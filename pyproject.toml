@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spec-kit-sdd"
+version = "1.0.0"
+description = "A gate-enforced spec-driven-development artifact suite: generates the spec→plan→tasks→research→contracts→quickstart→threat-model→security-review→decision-record chain, refusing any artifact that would skip the Constitution Check, Independent Test, or migration-reversibility gate."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Tarun Bhasin" }]
+keywords = ["spec-driven-development", "sdd", "spec-kit", "adr", "threat-model", "governance", "documentation", "guardrails"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spec_kit_sdd"]
